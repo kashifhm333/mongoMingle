@@ -6,6 +6,14 @@ A containerized Node.js, Express, and MongoDB CRUD web application using EJS ser
 
 MongoMingle provides a clean user-management interface for creating, viewing, editing, and deleting user profiles (name, email, and avatar image URL) persisted in MongoDB. It demonstrates full-stack server-side rendering with Express 5 and Mongoose 9 alongside containerization and health-checked multi-service orchestration.
 
+## Screenshots
+
+### Create User Page (`/`)
+![Create User Page](docs/screenshots/home-create-user.png)
+
+### Users Directory (`/read`)
+![Users Directory](docs/screenshots/users-list.png)
+
 ## Features
 
 - **Create Users**: Submit user details (`name`, `email`, `image`) via `POST /create`.
@@ -97,3 +105,4 @@ docker build -t mongo-mingle:local .
 ## License
 
 ISC
+
